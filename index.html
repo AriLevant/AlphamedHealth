@@ -1,0 +1,1688 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AlphamedHealth — 个人日常健康生活管理应用官网</title>
+  <meta name="description" content="AlphamedHealth是一款个人日常健康管理应用，支持智能健康设备连接，提供运动、睡眠、体重等日常健康数据记录、趋势分析及亲友关爱分享功能。" />
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <style>
+    :root {
+      --primary: #0F7AF1;
+      --primary-dark: #0A5EC2;
+      --primary-soft: #EAF4FF;
+      --accent: #10B981;
+      --accent-soft: #ECFDF5;
+      --text-main: #0F172A;
+      --text-sub: #475569;
+      --text-muted: #64748B;
+      --bg-page: #FFFFFF;
+      --bg-soft: #F6F9FC;
+      --border: #E2E8F0;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 12px 32px rgba(15, 122, 241, 0.10);
+      --shadow-lg: 0 24px 54px rgba(15, 23, 42, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text-main);
+      background: var(--bg-page);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(226, 232, 240, 0.85);
+    }
+
+    .navbar-inner {
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 19px;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+    }
+
+    .brand img {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(15, 122, 241, 0.25);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text-sub);
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .lang-btn {
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--text-sub);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .btn-nav-dl {
+      padding: 9px 18px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 600;
+      transition: all 0.2s ease;
+      box-shadow: 0 6px 16px rgba(15, 122, 241, 0.26);
+    }
+
+    .btn-nav-dl:hover {
+      background: var(--primary-dark);
+      transform: translateY(-1px);
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: radial-gradient(circle at 82% 18%, rgba(15, 122, 241, 0.12), transparent 46%),
+                  radial-gradient(circle at 12% 84%, rgba(16, 185, 129, 0.08), transparent 42%),
+                  linear-gradient(180deg, #F4F9FF 0%, #FFFFFF 100%);
+      padding: 72px 0 84px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 4.2vw, 48px);
+      line-height: 1.18;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--text-main);
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      color: var(--primary);
+    }
+
+    .hero-desc {
+      font-size: 17px;
+      color: var(--text-sub);
+      max-width: 560px;
+      margin-bottom: 30px;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 26px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 24px;
+      border-radius: 14px;
+      font-size: 15px;
+      font-weight: 600;
+      transition: all 0.22s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #FFFFFF;
+      box-shadow: 0 12px 24px rgba(15, 122, 241, 0.28);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 16px 30px rgba(15, 122, 241, 0.34);
+    }
+
+    .btn-secondary {
+      background: #FFFFFF;
+      color: var(--text-main);
+      border: 1.5px solid #CBD5E1;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      transform: translateY(-2px);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .hero-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Phone Mockup */
+    .hero-visual {
+      display: flex;
+      justify-content: center;
+    }
+
+    .phone-frame {
+      width: 318px;
+      background: #0F172A;
+      border-radius: 42px;
+      padding: 11px;
+      box-shadow: var(--shadow-lg), 0 0 0 1px rgba(15, 23, 42, 0.08);
+    }
+
+    .phone-screen {
+      background: #F4F7FB;
+      border-radius: 32px;
+      overflow: hidden;
+      padding: 18px 16px 14px;
+    }
+
+    .phone-notch {
+      width: 96px;
+      height: 18px;
+      background: #0F172A;
+      border-radius: 999px;
+      margin: -6px auto 14px;
+    }
+
+    .app-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .app-topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .app-topbar-left img {
+      width: 26px;
+      height: 26px;
+      border-radius: 7px;
+    }
+
+    .app-topbar-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .status-pill {
+      font-size: 11px;
+      font-weight: 600;
+      color: #059669;
+      background: #D1FAE5;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .hero-card {
+      background: linear-gradient(135deg, #0F7AF1 0%, #2B95FF 100%);
+      color: #FFFFFF;
+      border-radius: 18px;
+      padding: 16px;
+      margin-bottom: 12px;
+      box-shadow: 0 10px 20px rgba(15, 122, 241, 0.25);
+    }
+
+    .hero-card-label {
+      font-size: 11px;
+      opacity: 0.88;
+      margin-bottom: 4px;
+    }
+
+    .hero-card-value {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      font-size: 28px;
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 10px;
+    }
+
+    .hero-card-value small {
+      font-size: 12px;
+      font-weight: 500;
+      opacity: 0.9;
+    }
+
+    .progress-bar {
+      height: 6px;
+      background: rgba(255, 255, 255, 0.28);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 8px;
+    }
+
+    .progress-fill {
+      width: 84%;
+      height: 100%;
+      background: #FFFFFF;
+      border-radius: 999px;
+    }
+
+    .hero-card-sub {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      opacity: 0.9;
+    }
+
+    .metric-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .metric-tile {
+      background: #FFFFFF;
+      border-radius: 14px;
+      padding: 12px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+
+    .metric-tile-title {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .metric-tile-val {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .metric-tile-val small {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .mini-chart-card {
+      background: #FFFFFF;
+      border-radius: 14px;
+      padding: 12px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+
+    .mini-chart-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: var(--text-sub);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .phone-tabs {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      text-align: center;
+      padding-top: 8px;
+      border-top: 1px solid #E2E8F0;
+      font-size: 10px;
+      color: var(--text-muted);
+    }
+
+    .phone-tabs .active {
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    /* Sections */
+    .section {
+      padding: 80px 0;
+    }
+
+    .section-soft {
+      background: var(--bg-soft);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 50px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(26px, 3vw, 36px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+      color: var(--text-main);
+    }
+
+    .section-header p {
+      font-size: 16px;
+      color: var(--text-sub);
+    }
+
+    /* Feature Grid */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .feature-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 26px;
+      transition: all 0.25s ease;
+    }
+
+    .feature-card:hover {
+      border-color: rgba(15, 122, 241, 0.35);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-3px);
+    }
+
+    .feature-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+
+    .feature-icon.green {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .feature-card h3 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--text-main);
+    }
+
+    .feature-card p {
+      font-size: 14.5px;
+      color: var(--text-sub);
+      line-height: 1.7;
+    }
+
+    /* Preview Screens */
+    .preview-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .preview-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .preview-mockup {
+      background: #F4F7FB;
+      border: 1px solid #E2E8F0;
+      border-radius: 16px;
+      padding: 16px;
+      min-height: 210px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .mock-row {
+      background: #FFFFFF;
+      border-radius: 12px;
+      padding: 11px 13px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    }
+
+    .mock-badge-blue {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    .mock-badge-green {
+      font-size: 11px;
+      font-weight: 600;
+      color: #059669;
+      background: #D1FAE5;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    .preview-card h3 {
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    .preview-card p {
+      font-size: 14px;
+      color: var(--text-sub);
+    }
+
+    /* Steps */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+
+    .step-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px 20px;
+      position: relative;
+    }
+
+    .step-num {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--primary);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+
+    .step-card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .step-card p {
+      font-size: 14px;
+      color: var(--text-sub);
+    }
+
+    /* Download Section */
+    .download-box {
+      background: linear-gradient(135deg, #0D5FD6 0%, #0F7AF1 55%, #2393FF 100%);
+      border-radius: 28px;
+      padding: 52px 44px;
+      color: #FFFFFF;
+      box-shadow: 0 24px 50px rgba(15, 122, 241, 0.28);
+    }
+
+    .download-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 24px;
+      margin-bottom: 34px;
+    }
+
+    .download-brand {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .download-brand img {
+      width: 68px;
+      height: 68px;
+      border-radius: 18px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+      border: 2px solid rgba(255, 255, 255, 0.45);
+    }
+
+    .download-brand h2 {
+      font-size: 28px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .download-brand p {
+      font-size: 15px;
+      opacity: 0.9;
+    }
+
+    .download-cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .dl-card {
+      background: rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      border-radius: 18px;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .dl-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .dl-card h3 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .dl-card p {
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    .dl-tag {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.22);
+      white-space: nowrap;
+    }
+
+    .dl-btn-white {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 13px 20px;
+      border-radius: 12px;
+      background: #FFFFFF;
+      color: var(--primary-dark);
+      font-size: 15px;
+      font-weight: 700;
+      transition: all 0.2s ease;
+    }
+
+    .dl-btn-white:hover {
+      background: #F1F7FF;
+      transform: translateY(-2px);
+    }
+
+    .dl-meta {
+      margin-top: 22px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.22);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      font-size: 13px;
+      opacity: 0.9;
+    }
+
+    /* Footer */
+    .footer {
+      background: #0F172A;
+      color: #CBD5E1;
+      padding: 52px 0 36px;
+      font-size: 14px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 36px;
+      padding-bottom: 34px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+      margin-bottom: 24px;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 18px;
+      margin-bottom: 12px;
+    }
+
+    .footer-brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+
+    .footer h4 {
+      color: #FFFFFF;
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .footer ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .footer a:hover,
+    .footer button:hover {
+      color: #FFFFFF;
+    }
+
+    .footer-link-btn {
+      background: none;
+      border: none;
+      color: #CBD5E1;
+      font-size: 14px;
+      cursor: pointer;
+      padding: 0;
+      font-family: inherit;
+      text-align: left;
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 14px;
+      font-size: 13px;
+      color: #94A3B8;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.56);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 200;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: #FFFFFF;
+      border-radius: 20px;
+      max-width: 680px;
+      width: 100%;
+      max-height: 82vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .modal-header {
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .modal-header h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .modal-close {
+      border: none;
+      background: #F1F5F9;
+      color: var(--text-sub);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .modal-body {
+      padding: 22px 24px;
+      overflow-y: auto;
+      font-size: 14.5px;
+      color: var(--text-sub);
+      line-height: 1.8;
+    }
+
+    .modal-body h4 {
+      color: var(--text-main);
+      margin: 16px 0 6px;
+      font-size: 15.5px;
+    }
+
+    .modal-body h4:first-child {
+      margin-top: 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .features-grid,
+      .preview-grid,
+      .steps-grid,
+      .download-cards,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        padding: 48px 0 60px;
+      }
+
+      .download-box {
+        padding: 34px 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="brand" href="#top">
+        <img alt="AlphamedHealth Icon" src="data:image/png;base64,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" />
+        <span>AlphamedHealth</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features" data-i18n="nav_features">核心功能</a>
+        <a href="#preview" data-i18n="nav_preview">界面预览</a>
+        <a href="#workflow" data-i18n="nav_workflow">使用流程</a>
+        <a href="#download" data-i18n="nav_download">应用下载</a>
+        <a href="#contact" data-i18n="nav_contact">联系我们</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang-btn" id="langToggle" type="button">EN / 中文</button>
+        <a class="btn-nav-dl" href="#download" data-i18n="nav_cta">立即下载</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge">
+          <span class="badge-dot"></span>
+          <span data-i18n="hero_badge">AlphamedHealth v1.0.23 · 个人日常健康生活伴侣</span>
+        </div>
+        <h1 data-i18n-html="hero_title">记录每日健康点滴<br /><span>拥抱更规律的活力生活</span></h1>
+        <p class="hero-desc" data-i18n="hero_desc">
+          AlphamedHealth 是一款专注个人日常健康管理的移动应用，支持智能健康设备蓝牙连接与数据同步，为您提供运动步数、睡眠质量、体重变化及日常健康数据的可视化记录、多维趋势分析与亲友关爱分享服务。
+        </p>
+        <div class="cta-group">
+          <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.urion.alphamedhealth&hl=en" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M3.61 1.814L13.793 12 3.61 22.186a1.99 1.99 0 0 1-.61-1.436V3.25c0-.552.224-1.052.61-1.436zm11.244 11.246l2.893 2.893-11.28 6.416 8.387-9.309zm3.94-3.94l2.388 1.358c.97.552.97 1.95 0 2.502l-2.388 1.358-2.88-2.88 2.88-2.338zM6.467 1.631l11.28 6.416-2.893 2.893-8.387-9.309z"/>
+            </svg>
+            <span data-i18n="btn_google_play">Google Play 下载</span>
+          </a>
+          <a class="btn-secondary" href="https://www.pgyer.com/alphamedhealth-android-5" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            <span data-i18n="btn_apk">Android APK 直接下载</span>
+          </a>
+        </div>
+        <div class="hero-meta">
+          <span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
+            <span data-i18n="meta_free">免费下载使用</span>
+          </span>
+          <span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
+            <span data-i18n="meta_lang">支持中文 / English</span>
+          </span>
+          <span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
+            <span data-i18n="meta_sync">蓝牙硬件快捷同步</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Phone Dashboard Visual -->
+      <div class="hero-visual">
+        <div class="phone-frame" aria-label="AlphamedHealth App Dashboard Preview">
+          <div class="phone-screen">
+            <div class="phone-notch"></div>
+            <div class="app-topbar">
+              <div class="app-topbar-left">
+                <img alt="Icon" src="data:image/png;base64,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" />
+                <span class="app-topbar-title">AlphamedHealth</span>
+              </div>
+              <span class="status-pill" data-i18n="mock_connected">设备已连接</span>
+            </div>
+
+            <div class="hero-card">
+              <div class="hero-card-label" data-i18n="mock_steps_label">今日活动步数</div>
+              <div class="hero-card-value">8,420 <small data-i18n="mock_steps_unit">步</small></div>
+              <div class="progress-bar"><div class="progress-fill"></div></div>
+              <div class="hero-card-sub">
+                <span data-i18n="mock_kcal">热量 326 千卡</span>
+                <span data-i18n="mock_goal">目标 84%</span>
+              </div>
+            </div>
+
+            <div class="metric-grid">
+              <div class="metric-tile">
+                <div class="metric-tile-title" data-i18n="mock_sleep">昨晚睡眠</div>
+                <div class="metric-tile-val">7<small>h</small> 45<small>m</small></div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-tile-title" data-i18n="mock_weight">体重记录</div>
+                <div class="metric-tile-val">62.5 <small>kg</small></div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-tile-title" data-i18n="mock_duration">锻炼时长</div>
+                <div class="metric-tile-val">42 <small data-i18n="mock_min">分钟</small></div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-tile-title" data-i18n="mock_sync_card">数据同步</div>
+                <div class="metric-tile-val" style="color:#0F7AF1;font-size:15px;" data-i18n="mock_synced">刚刚已同步</div>
+              </div>
+            </div>
+
+            <div class="mini-chart-card">
+              <div class="mini-chart-head">
+                <span data-i18n="mock_trend">近 7 日健康活跃趋势</span>
+                <span style="color:#0F7AF1;">周统计</span>
+              </div>
+              <svg width="100%" height="52" viewBox="0 0 240 52" fill="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#0F7AF1" stop-opacity="0.28"/>
+                    <stop offset="100%" stop-color="#0F7AF1" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <path d="M8 38 L46 28 L84 32 L122 18 L160 22 L198 11 L232 15 L232 50 L8 50 Z" fill="url(#areaGrad)"/>
+                <path d="M8 38 L46 28 L84 32 L122 18 L160 22 L198 11 L232 15" stroke="#0F7AF1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="198" cy="11" r="3.5" fill="#FFFFFF" stroke="#0F7AF1" stroke-width="2.2"/>
+                <circle cx="232" cy="15" r="3.5" fill="#0F7AF1"/>
+              </svg>
+            </div>
+
+            <div class="phone-tabs">
+              <span class="active" data-i18n="tab_health">健康</span>
+              <span data-i18n="tab_device">设备</span>
+              <span data-i18n="tab_care">关爱</span>
+              <span data-i18n="tab_guide">指南</span>
+              <span data-i18n="tab_my">我的</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Features -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="feat_tag">CORE FEATURES</span>
+        <h2 data-i18n="feat_title">一站式个人日常健康管理体验</h2>
+        <p data-i18n="feat_sub">围绕日常运动、睡眠、体重与智能设备协同，打造简洁高效的个人与家庭健康管理平台。</p>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3 data-i18n="f1_t">多维日常健康记录</h3>
+          <p data-i18n="f1_d">支持记录每日运动步数、活动热量、锻炼时长、睡眠周期、体重变化及日常体征指标，数据自动归档，随时便捷查阅。</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon green">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6.5 6.5l11 11L12 23V1l5.5 5.5-11 11"/></svg>
+          </div>
+          <h3 data-i18n="f2_t">智能健康硬件互联</h3>
+          <p data-i18n="f2_d">通过蓝牙快速扫描或扫码绑定智能手表、智能体重秤、智能睡眠仪等日常健康设备，测量后一键同步至手机端。</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          </div>
+          <h3 data-i18n="f3_t">日周月年趋势分析</h3>
+          <p data-i18n="f3_d">自动生成日、周、月、年可视化图表与统计摘要，清晰呈现运动习惯与身体状态变化，助力长期坚持健康目标。</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon green">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3 data-i18n="f4_t">亲友健康关爱互动</h3>
+          <p data-i18n="f4_d">内置“关爱”与成员管理功能，经双方确认添加亲友后，可随时了解家人的日常健康记录动态，让关怀不受距离限制。</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </div>
+          <h3 data-i18n="f5_t">健康指南与目标定制</h3>
+          <p data-i18n="f5_d">提供运动健身、作息规律与日常养生科普内容，支持个性化设置步数与体重目标，陪伴您稳步提升日常活力。</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon green">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+          </div>
+          <h3 data-i18n="f6_t">快捷分享与数据导出</h3>
+          <p data-i18n="f6_d">支持将健康记录摘要生成精美卡片分享至微信好友或朋友圈，也可通过本地文件或邮箱导出备份，安全掌握个人数据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interface Preview -->
+  <section class="section section-soft" id="preview">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="prev_tag">APP INTERFACE</span>
+        <h2 data-i18n="prev_title">清晰直观的五大功能模块</h2>
+        <p data-i18n="prev_sub">界面布局简洁明快，兼顾中英文双语体验，让各年龄段用户都能轻松上手。</p>
+      </div>
+
+      <div class="preview-grid">
+        <div class="preview-card">
+          <div class="preview-mockup">
+            <div class="mock-row">
+              <strong data-i18n="p1_r1">每日健康看板</strong>
+              <span class="mock-badge-blue">日 / 周 / 月 / 年</span>
+            </div>
+            <div class="mock-row">
+              <span data-i18n="p1_r2">运动步数与活动热量</span>
+              <strong>8,420 步</strong>
+            </div>
+            <div class="mock-row">
+              <span data-i18n="p1_r3">睡眠记录与体重目标</span>
+              <strong>7h 45m · 62.5 kg</strong>
+            </div>
+            <div class="mock-row">
+              <span data-i18n="p1_r4">支持手动录入与历史导出</span>
+              <span class="mock-badge-green" data-i18n="p1_b4">已同步</span>
+            </div>
+          </div>
+          <div>
+            <h3 data-i18n="p1_t">健康首页与统计分析</h3>
+            <p data-i18n="p1_d">集中展示当日核心运动、睡眠、体重与健康体征卡片，点击任意模块即可查看趋势折线与完整历史列表。</p>
+          </div>
+        </div>
+
+        <div class="preview-card">
+          <div class="preview-mockup">
+            <div class="mock-row">
+              <strong data-i18n="p2_r1">我的智能设备</strong>
+              <span class="mock-badge-blue" data-i18n="p2_b1">蓝牙 / 扫码</span>
+            </div>
+            <div class="mock-row">
+              <span data-i18n="p2_r2">Alphamed 智能手表</span>
+              <span class="mock-badge-green" data-i18n="p2_b2">已连接</span>
+            </div>
+            <div class="mock-row">
+              <span data-i18n="p2_r3">Alphamed 智能体重秤</span>
+              <span class="mock-badge-green" data-i18n="p2_b3">已绑定</span>
+            </div>
+            <div class="mock-row">
+              <span data-i18n="p2_r4">Alphamed 智能睡眠仪</span>
+              <span class="mock-badge-blue" data-i18n="p2_b4">支持多设备</span>
+            </div>
+          </div>
+          <div>
+            <h3 data-i18n="p2_t">设备管理与快速配对</h3>
+            <p data-i18n="p2_d">蓝牙自动发现附近兼容硬件，支持扫码添加、时间同步、电量查看与一键解绑，多台设备统一管理。</p>
+          </div>
+        </div>
+
+        <div class="preview-card">
+          <div class="preview-mockup">
+            <div class="mock-row">
+              <strong data-i18n="p3_r1">亲友关爱与社交分享</strong>
+              <span class="mock-badge-green" data-i18n="p3_b1">隐私可控</span>
+            </div>
+            <div class="mock-row">
+              <span data-i18n="p3_r2">家人健康动态查看</span>
+              <span class="mock-badge-blue" data-i18n="p3_b2">双向授权</span>
+            </div>
+            <div class="mock-row">
+              <span data-i18n="p3_r3">健康摘要卡片分享</span>
+              <strong>微信好友 / 朋友圈</strong>
+            </div>
+            <div class="mock-row">
+              <span data-i18n="p3_r4">多账号方式与游客体验</span>
+              <span class="mock-badge-blue" data-i18n="p3_b4">安全便捷</span>
+            </div>
+          </div>
+          <div>
+            <h3 data-i18n="p3_t">关爱互动与微信分享</h3>
+            <p data-i18n="p3_d">支持邮箱注册与游客模式无缝升级，可将个人健康记录以图片形式分享至微信，或通过邮箱导出归档。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Workflow -->
+  <section class="section" id="workflow">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="wf_tag">HOW IT WORKS</span>
+        <h2 data-i18n="wf_title">四步开启个人健康管理</h2>
+        <p data-i18n="wf_sub">从安装登录到设备同步与趋势分享，每一步都清晰顺畅。</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <h3 data-i18n="s1_t">下载并登录账号</h3>
+          <p data-i18n="s1_d">通过 Google Play 或安卓 APK 安装包下载，阅读隐私协议后支持邮箱登录、快捷登录或游客先行体验。</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <h3 data-i18n="s2_t">连接设备或手动录入</h3>
+          <p data-i18n="s2_d">开启手机蓝牙扫描或扫码绑定智能健康设备，也可随时手动记录每日体重、运动与日常健康数据。</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <h3 data-i18n="s3_t">查看多维趋势报告</h3>
+          <p data-i18n="s3_d">在“健康”模块浏览日、周、月、年统计折线，结合“指南”板块的科普文章调整个人生活目标。</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">04</div>
+          <h3 data-i18n="s4_t">亲友关爱与一键分享</h3>
+          <p data-i18n="s4_d">通过“关爱”添加家人好友，或将健康记录摘要卡片分享至微信好友/朋友圈，也可导出至本地与邮箱。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download -->
+  <section class="section section-soft" id="download">
+    <div class="container">
+      <div class="download-box">
+        <div class="download-head">
+          <div class="download-brand">
+            <img alt="AlphamedHealth Logo" src="data:image/png;base64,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" />
+            <div>
+              <h2 data-i18n="dl_title">立即下载 AlphamedHealth</h2>
+              <p data-i18n="dl_sub">选择官方应用商店或直接获取 Android 安装包，开启您的每日健康之旅。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="download-cards">
+          <div class="dl-card">
+            <div class="dl-card-top">
+              <div>
+                <h3 data-i18n="dl_gp_t">Google Play 官方商店</h3>
+                <p data-i18n="dl_gp_d">适用于支持 Google Play 服务的海外及国际版 Android 设备，自动接收后续版本更新。</p>
+              </div>
+              <span class="dl-tag" data-i18n="dl_gp_tag">推荐渠道</span>
+            </div>
+            <a class="dl-btn-white" href="https://play.google.com/store/apps/details?id=com.urion.alphamedhealth&hl=en" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M3.61 1.814L13.793 12 3.61 22.186a1.99 1.99 0 0 1-.61-1.436V3.25c0-.552.224-1.052.61-1.436zm11.244 11.246l2.893 2.893-11.28 6.416 8.387-9.309zm3.94-3.94l2.388 1.358c.97.552.97 1.95 0 2.502l-2.388 1.358-2.88-2.88 2.88-2.338zM6.467 1.631l11.28 6.416-2.893 2.893-8.387-9.309z"/></svg>
+              <span data-i18n="dl_gp_btn">前往 Google Play 下载</span>
+            </a>
+          </div>
+
+          <div class="dl-card">
+            <div class="dl-card-top">
+              <div>
+                <h3 data-i18n="dl_apk_t">Android APK 直接下载</h3>
+                <p data-i18n="dl_apk_d">通过蒲公英分发页面获取官方签名 Android APK 安装包，适合国内及通用安卓手机直接安装。</p>
+              </div>
+              <span class="dl-tag" data-i18n="dl_apk_tag">通用安卓</span>
+            </div>
+            <a class="dl-btn-white" href="https://www.pgyer.com/alphamedhealth-android-5" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span data-i18n="dl_apk_btn">获取 Android APK 安装包</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="dl-meta">
+          <span data-i18n="dl_meta_ver">当前版本：v1.0.23</span>
+          <span data-i18n="dl_meta_pkg">应用包名：com.urion.alphamedhealth</span>
+          <span data-i18n="dl_meta_sys">适用系统：Android 8.0 及以上</span>
+          <span data-i18n="dl_meta_perm">核心能力：蓝牙设备连接 · 扫码配对 · 微信分享</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img alt="AlphamedHealth" src="data:image/png;base64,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" />
+            <span>AlphamedHealth</span>
+          </div>
+          <p data-i18n="footer_about">
+            专注个人与家庭日常健康生活管理，通过智能设备数据同步与可视化趋势分析，陪伴您养成规律健康的生活习惯。
+          </p>
+        </div>
+
+        <div>
+          <h4 data-i18n="footer_links_title">快速导航</h4>
+          <ul>
+            <li><a href="#features" data-i18n="nav_features">核心功能</a></li>
+            <li><a href="#preview" data-i18n="nav_preview">界面预览</a></li>
+            <li><a href="#download" data-i18n="nav_download">应用下载</a></li>
+            <li><button class="footer-link-btn" type="button" onclick="openModal('privacy')" data-i18n="footer_privacy">隐私政策</button></li>
+            <li><button class="footer-link-btn" type="button" onclick="openModal('terms')" data-i18n="footer_terms">用户服务协议</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 data-i18n="footer_contact_title">开发运营与联系</h4>
+          <ul>
+            <li data-i18n="footer_company">开发主体：深圳市优瑞恩科技有限公司</li>
+            <li><span data-i18n="footer_email_label">客服与反馈邮箱：</span><a href="mailto:ceshi@urionsz.com">ceshi@urionsz.com</a></li>
+            <li data-i18n="footer_notice">提示：本应用仅用于个人日常健康数据记录与生活方式管理参考。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 AlphamedHealth · <span data-i18n="footer_corp">深圳市优瑞恩科技有限公司 版权所有</span></span>
+        <span data-i18n="footer_rights">All Rights Reserved</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Legal Modal -->
+  <div class="modal-backdrop" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="modalTitle">隐私政策</h3>
+        <button class="modal-close" type="button" onclick="closeModal()" aria-label="Close">×</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script>
+    const i18n = {
+      zh: {
+        nav_features: "核心功能",
+        nav_preview: "界面预览",
+        nav_workflow: "使用流程",
+        nav_download: "应用下载",
+        nav_contact: "联系我们",
+        nav_cta: "立即下载",
+        hero_badge: "AlphamedHealth v1.0.23 · 个人日常健康生活伴侣",
+        hero_title: "记录每日健康点滴<br /><span>拥抱更规律的活力生活</span>",
+        hero_desc: "AlphamedHealth 是一款专注个人日常健康管理的移动应用，支持智能健康设备蓝牙连接与数据同步，为您提供运动步数、睡眠质量、体重变化及日常健康数据的可视化记录、多维趋势分析与亲友关爱分享服务。",
+        btn_google_play: "Google Play 下载",
+        btn_apk: "Android APK 直接下载",
+        meta_free: "免费下载使用",
+        meta_lang: "支持中文 / English",
+        meta_sync: "蓝牙硬件快捷同步",
+        mock_connected: "设备已连接",
+        mock_steps_label: "今日活动步数",
+        mock_steps_unit: "步",
+        mock_kcal: "热量 326 千卡",
+        mock_goal: "目标 84%",
+        mock_sleep: "昨晚睡眠",
+        mock_weight: "体重记录",
+        mock_duration: "锻炼时长",
+        mock_min: "分钟",
+        mock_sync_card: "数据同步",
+        mock_synced: "刚刚已同步",
+        mock_trend: "近 7 日健康活跃趋势",
+        tab_health: "健康",
+        tab_device: "设备",
+        tab_care: "关爱",
+        tab_guide: "指南",
+        tab_my: "我的",
+        feat_tag: "CORE FEATURES",
+        feat_title: "一站式个人日常健康管理体验",
+        feat_sub: "围绕日常运动、睡眠、体重与智能设备协同，打造简洁高效的个人与家庭健康管理平台。",
+        f1_t: "多维日常健康记录",
+        f1_d: "支持记录每日运动步数、活动热量、锻炼时长、睡眠周期、体重变化及日常体征指标，数据自动归档，随时便捷查阅。",
+        f2_t: "智能健康硬件互联",
+        f2_d: "通过蓝牙快速扫描或扫码绑定智能手表、智能体重秤、智能睡眠仪等日常健康设备，测量后一键同步至手机端。",
+        f3_t: "日周月年趋势分析",
+        f3_d: "自动生成日、周、月、年可视化图表与统计摘要，清晰呈现运动习惯与身体状态变化，助力长期坚持健康目标。",
+        f4_t: "亲友健康关爱互动",
+        f4_d: "内置“关爱”与成员管理功能，经双方确认添加亲友后，可随时了解家人的日常健康记录动态，让关怀不受距离限制。",
+        f5_t: "健康指南与目标定制",
+        f5_d: "提供运动健身、作息规律与日常养生科普内容，支持个性化设置步数与体重目标，陪伴您稳步提升日常活力。",
+        f6_t: "快捷分享与数据导出",
+        f6_d: "支持将健康记录摘要生成精美卡片分享至微信好友或朋友圈，也可通过本地文件或邮箱导出备份，安全掌握个人数据。",
+        prev_tag: "APP INTERFACE",
+        prev_title: "清晰直观的五大功能模块",
+        prev_sub: "界面布局简洁明快，兼顾中英文双语体验，让各年龄段用户都能轻松上手。",
+        p1_r1: "每日健康看板",
+        p1_r2: "运动步数与活动热量",
+        p1_r3: "睡眠记录与体重目标",
+        p1_r4: "支持手动录入与历史导出",
+        p1_b4: "已同步",
+        p1_t: "健康首页与统计分析",
+        p1_d: "集中展示当日核心运动、睡眠、体重与健康体征卡片，点击任意模块即可查看趋势折线与完整历史列表。",
+        p2_r1: "我的智能设备",
+        p2_b1: "蓝牙 / 扫码",
+        p2_r2: "Alphamed 智能手表",
+        p2_b2: "已连接",
+        p2_r3: "Alphamed 智能体重秤",
+        p2_b3: "已绑定",
+        p2_r4: "Alphamed 智能睡眠仪",
+        p2_b4: "支持多设备",
+        p2_t: "设备管理与快速配对",
+        p2_d: "蓝牙自动发现附近兼容硬件，支持扫码添加、时间同步、电量查看与一键解绑，多台设备统一管理。",
+        p3_r1: "亲友关爱与社交分享",
+        p3_b1: "隐私可控",
+        p3_r2: "家人健康动态查看",
+        p3_b2: "双向授权",
+        p3_r3: "健康摘要卡片分享",
+        p3_r4: "多账号方式与游客体验",
+        p3_b4: "安全便捷",
+        p3_t: "关爱互动与微信分享",
+        p3_d: "支持邮箱注册与游客模式无缝升级，可将个人健康记录以图片形式分享至微信，或通过邮箱导出归档。",
+        wf_tag: "HOW IT WORKS",
+        wf_title: "四步开启个人健康管理",
+        wf_sub: "从安装登录到设备同步与趋势分享，每一步都清晰顺畅。",
+        s1_t: "下载并登录账号",
+        s1_d: "通过 Google Play 或安卓 APK 安装包下载，阅读隐私协议后支持邮箱登录、快捷登录或游客先行体验。",
+        s2_t: "连接设备或手动录入",
+        s2_d: "开启手机蓝牙扫描或扫码绑定智能健康设备，也可随时手动记录每日体重、运动与日常健康数据。",
+        s3_t: "查看多维趋势报告",
+        s3_d: "在“健康”模块浏览日、周、月、年统计折线，结合“指南”板块的科普文章调整个人生活目标。",
+        s4_t: "亲友关爱与一键分享",
+        s4_d: "通过“关爱”添加家人好友，或将健康记录摘要卡片分享至微信好友/朋友圈，也可导出至本地与邮箱。",
+        dl_title: "立即下载 AlphamedHealth",
+        dl_sub: "选择官方应用商店或直接获取 Android 安装包，开启您的每日健康之旅。",
+        dl_gp_t: "Google Play 官方商店",
+        dl_gp_d: "适用于支持 Google Play 服务的海外及国际版 Android 设备，自动接收后续版本更新。",
+        dl_gp_tag: "推荐渠道",
+        dl_gp_btn: "前往 Google Play 下载",
+        dl_apk_t: "Android APK 直接下载",
+        dl_apk_d: "通过蒲公英分发页面获取官方签名 Android APK 安装包，适合国内及通用安卓手机直接安装。",
+        dl_apk_tag: "通用安卓",
+        dl_apk_btn: "获取 Android APK 安装包",
+        dl_meta_ver: "当前版本：v1.0.23",
+        dl_meta_pkg: "应用包名：com.urion.alphamedhealth",
+        dl_meta_sys: "适用系统：Android 8.0 及以上",
+        dl_meta_perm: "核心能力：蓝牙设备连接 · 扫码配对 · 微信分享",
+        footer_about: "专注个人与家庭日常健康生活管理，通过智能设备数据同步与可视化趋势分析，陪伴您养成规律健康的生活习惯。",
+        footer_links_title: "快速导航",
+        footer_privacy: "隐私政策",
+        footer_terms: "用户服务协议",
+        footer_contact_title: "开发运营与联系",
+        footer_company: "开发主体：深圳市优瑞恩科技有限公司",
+        footer_email_label: "客服与反馈邮箱：",
+        footer_notice: "提示：本应用仅用于个人日常健康数据记录与生活方式管理参考。",
+        footer_corp: "深圳市优瑞恩科技有限公司 版权所有",
+        footer_rights: "All Rights Reserved"
+      },
+      en: {
+        nav_features: "Features",
+        nav_preview: "Preview",
+        nav_workflow: "How It Works",
+        nav_download: "Download",
+        nav_contact: "Contact",
+        nav_cta: "Download",
+        hero_badge: "AlphamedHealth v1.0.23 · Personal Daily Wellness Companion",
+        hero_title: "Track Your Everyday Health<br /><span>Build Better Daily Habits</span>",
+        hero_desc: "AlphamedHealth is a personal wellness app that syncs with smart health devices via Bluetooth, helping you record daily steps, sleep, weight, and wellness metrics with clear trend charts and family sharing.",
+        btn_google_play: "Get it on Google Play",
+        btn_apk: "Download Android APK",
+        meta_free: "Free to Download",
+        meta_lang: "Chinese & English",
+        meta_sync: "Fast Bluetooth Sync",
+        mock_connected: "Connected",
+        mock_steps_label: "Today's Steps",
+        mock_steps_unit: "steps",
+        mock_kcal: "326 kcal burned",
+        mock_goal: "84% of goal",
+        mock_sleep: "Last Night Sleep",
+        mock_weight: "Weight Log",
+        mock_duration: "Active Time",
+        mock_min: "min",
+        mock_sync_card: "Device Sync",
+        mock_synced: "Just synced",
+        mock_trend: "7-Day Wellness Activity Trend",
+        tab_health: "Health",
+        tab_device: "Device",
+        tab_care: "Care",
+        tab_guide: "Guide",
+        tab_my: "Profile",
+        feat_tag: "CORE FEATURES",
+        feat_title: "All-in-One Personal Wellness Management",
+        feat_sub: "Designed around daily activity, sleep, weight, and smart device syncing for effortless everyday health tracking.",
+        f1_t: "Multi-Metric Daily Logging",
+        f1_d: "Track daily steps, active calories, workout duration, sleep patterns, weight logs, and personal wellness readings in one clean dashboard.",
+        f2_t: "Smart Device Connectivity",
+        f2_d: "Pair smart watches, body scales, sleep trackers, and compatible wellness devices via Bluetooth scan or QR code for instant syncing.",
+        f3_t: "Visual Trend Analytics",
+        f3_d: "Explore daily, weekly, monthly, and yearly charts to visualize lifestyle habits and stay on top of your personal wellness goals.",
+        f4_t: "Family & Friends Care",
+        f4_d: "Connect with family members with mutual consent to view shared daily wellness summaries and stay close from anywhere.",
+        f5_t: "Wellness Guides & Goals",
+        f5_d: "Read practical lifestyle and wellness articles while setting custom daily step and weight goals tailored to your routine.",
+        f6_t: "Easy Sharing & Backup",
+        f6_d: "Generate clean summary cards to share via WeChat friends or Moments, or export your personal logs locally and via email.",
+        prev_tag: "APP INTERFACE",
+        prev_title: "Five Intuitive Core Modules",
+        prev_sub: "Clean bilingual UI crafted for effortless everyday use across all age groups.",
+        p1_r1: "Daily Wellness Hub",
+        p1_r2: "Steps & Active Calories",
+        p1_r3: "Sleep & Weight Goals",
+        p1_r4: "Manual Entry & History Export",
+        p1_b4: "Synced",
+        p1_t: "Health Dashboard & Trends",
+        p1_d: "Review daily activity, sleep, weight, and wellness tiles at a glance, then tap any card for detailed multi-period charts.",
+        p2_r1: "My Smart Devices",
+        p2_b1: "Bluetooth / QR",
+        p2_r2: "Alphamed Smart Watch",
+        p2_b2: "Connected",
+        p2_r3: "Alphamed Smart Scale",
+        p2_b3: "Paired",
+        p2_r4: "Alphamed Sleep Tracker",
+        p2_b4: "Multi-Device",
+        p2_t: "Device Pairing & Control",
+        p2_d: "Discover nearby Bluetooth devices, pair via QR code, sync time, check battery status, and manage multiple devices effortlessly.",
+        p3_r1: "Family Care & Sharing",
+        p3_b1: "Privacy First",
+        p3_r2: "Shared Family Updates",
+        p3_b2: "Mutual Consent",
+        p3_r3: "Summary Card Sharing",
+        p3_r4: "Flexible Account & Guest Mode",
+        p3_b4: "Secure",
+        p3_t: "Care Network & WeChat Share",
+        p3_d: "Start quickly with email sign-in or guest mode, share wellness cards with friends on WeChat, or export backups via email.",
+        wf_tag: "HOW IT WORKS",
+        wf_title: "Start Tracking in 4 Simple Steps",
+        wf_sub: "A streamlined onboarding and daily tracking journey from installation to sharing.",
+        s1_t: "Install & Sign In",
+        s1_d: "Download via Google Play or Android APK, review the privacy policy, and sign in with email, quick login, or guest mode.",
+        s2_t: "Pair Device or Log Manually",
+        s2_d: "Connect compatible smart wellness devices via Bluetooth/QR scan, or log your daily weight and activity anytime.",
+        s3_t: "Explore Trend Charts",
+        s3_d: "Review daily, weekly, monthly, and yearly analytics alongside lifestyle tips in the Guide tab to refine your goals.",
+        s4_t: "Care & Share Progress",
+        s4_d: "Connect with family in the Care tab, share summary cards to WeChat, or export your personal records for safekeeping.",
+        dl_title: "Download AlphamedHealth Today",
+        dl_sub: "Choose Google Play or direct Android APK download to start your everyday wellness journey.",
+        dl_gp_t: "Google Play Store",
+        dl_gp_d: "Recommended for Android devices with Google Play Services for seamless installation and automatic updates.",
+        dl_gp_tag: "Recommended",
+        dl_gp_btn: "Open Google Play",
+        dl_apk_t: "Direct Android APK",
+        dl_apk_d: "Download the officially signed Android APK package via Pgyer for standard Android devices.",
+        dl_apk_tag: "Universal APK",
+        dl_apk_btn: "Download APK Package",
+        dl_meta_ver: "Version: v1.0.23",
+        dl_meta_pkg: "Package: com.urion.alphamedhealth",
+        dl_meta_sys: "Requires: Android 8.0+",
+        dl_meta_perm: "Highlights: Bluetooth Sync · QR Pairing · WeChat Share",
+        footer_about: "Dedicated to everyday personal and family wellness management through smart device syncing and clear visual trend analytics.",
+        footer_links_title: "Quick Links",
+        footer_privacy: "Privacy Policy",
+        footer_terms: "Terms of Service",
+        footer_contact_title: "Developer & Contact",
+        footer_company: "Developer: Shenzhen Urion Technology Co., Ltd.",
+        footer_email_label: "Support Email: ",
+        footer_notice: "Note: Designed solely for personal daily wellness tracking and lifestyle reference.",
+        footer_corp: "Shenzhen Urion Technology Co., Ltd.",
+        footer_rights: "All Rights Reserved"
+      }
+    };
+
+    const modalContent = {
+      privacy: {
+        zh: {
+          title: "AlphamedHealth 隐私政策概要",
+          body: `
+            <h4>1. 运营主体与适用范围</h4>
+            <p>AlphamedHealth 由深圳市优瑞恩科技有限公司开发与运营。本应用用于个人日常健康数据记录、智能健康设备蓝牙连接与趋势查看。我们高度重视您的个人信息与数据安全。</p>
+            <h4>2. 我们收集的信息</h4>
+            <p>在您使用本应用并明确同意的前提下，我们仅在实现对应功能所必需的范围内处理信息：包括账号注册邮箱、个人基础资料（昵称、性别、身高、体重等）、智能设备蓝牙连接状态及您主动同步或手动录入的日常运动、睡眠、体重等健康记录。</p>
+            <h4>3. 权限说明</h4>
+            <p>蓝牙与位置权限仅用于扫描及连接附近的智能健康设备；相机权限仅用于扫码快速配对设备；相册存储权限仅在您主动保存健康摘要图片或导出文件时申请。所有权限均遵循最小必要原则，您可随时在系统设置中管理或关闭。</p>
+            <h4>4. 数据安全与用户权利</h4>
+            <p>我们采用加密传输与访问控制机制保护您的个人数据。您可随时在应用内查阅、导出或删除个人健康记录，并可通过“我的 → 设置 → 注销账号”随时申请注销账号。如有疑问，请联系：ceshi@urionsz.com。</p>
+          `
+        },
+        en: {
+          title: "AlphamedHealth Privacy Policy Summary",
+          body: `
+            <h4>1. Operator & Scope</h4>
+            <p>AlphamedHealth is developed and operated by Shenzhen Urion Technology Co., Ltd. The app is designed for personal daily wellness logging, smart device Bluetooth synchronization, and trend visualization.</p>
+            <h4>2. Information We Process</h4>
+            <p>With your consent, we collect only the information necessary to deliver core features: account email, basic profile preferences (nickname, gender, height, weight), Bluetooth device pairing details, and daily activity, sleep, weight, and wellness logs that you choose to sync or enter.</p>
+            <h4>3. Device Permissions</h4>
+            <p>Bluetooth and location permissions are used solely to scan and connect nearby smart wellness devices; camera access is used for QR device pairing; storage access is requested only when you save summary images or export records.</p>
+            <h4>4. Data Control & Contact</h4>
+            <p>We safeguard user data with encrypted transmission and strict access controls. You may export or delete records and request full account deletion anytime in App Settings. Contact us at ceshi@urionsz.com.</p>
+          `
+        }
+      },
+      terms: {
+        zh: {
+          title: "AlphamedHealth 用户服务协议概要",
+          body: `
+            <h4>1. 服务内容</h4>
+            <p>AlphamedHealth 为用户提供智能健康硬件连接、日常运动与睡眠数据记录、体重管理、趋势图表分析、亲友健康关爱及摘要分享等个人生活方式管理服务。</p>
+            <h4>2. 账号与使用规范</h4>
+            <p>您可通过邮箱注册、授权快捷登录或游客模式体验本应用。请妥善保管您的账号凭据，并遵守当地法律法规，不得利用本服务从事任何违法或侵害他人合法权益的行为。</p>
+            <h4>3. 使用说明</h4>
+            <p>本应用展示的统计图表、目标进度及科普内容仅供个人日常健康生活管理与参考使用。</p>
+            <h4>4. 联系我们</h4>
+            <p>如对服务条款有任何疑问或建议，请发邮件至 ceshi@urionsz.com 与我们联系。</p>
+          `
+        },
+        en: {
+          title: "AlphamedHealth Terms of Service Summary",
+          body: `
+            <h4>1. Scope of Service</h4>
+            <p>AlphamedHealth provides smart wellness device pairing, daily activity/sleep/weight logging, trend charts, family care sharing, and personal record exports for everyday lifestyle management.</p>
+            <h4>2. Account & Acceptable Use</h4>
+            <p>You may access the service via email registration, supported third-party sign-in, or guest mode. Please keep your credentials secure and comply with applicable laws.</p>
+            <h4>3. General Wellness Notice</h4>
+            <p>All charts, summaries, goals, and lifestyle articles provided in AlphamedHealth are intended solely for everyday personal health tracking and general wellness reference.</p>
+            <h4>4. Contact</h4>
+            <p>For questions regarding these terms, please contact ceshi@urionsz.com.</p>
+          `
+        }
+      }
+    };
+
+    let currentLang = "zh";
+
+    function applyLang(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+      document.title = lang === "zh"
+        ? "AlphamedHealth — 个人日常健康生活管理应用官网"
+        : "AlphamedHealth — Personal Daily Health & Wellness App";
+      const dict = i18n[lang];
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+      document.querySelectorAll("[data-i18n-html]").forEach(el => {
+        const key = el.getAttribute("data-i18n-html");
+        if (dict[key]) el.innerHTML = dict[key];
+      });
+      document.getElementById("langToggle").textContent = lang === "zh" ? "English" : "简体中文";
+    }
+
+    document.getElementById("langToggle").addEventListener("click", () => {
+      applyLang(currentLang === "zh" ? "en" : "zh");
+    });
+
+    function openModal(type) {
+      const item = modalContent[type][currentLang];
+      document.getElementById("modalTitle").textContent = item.title;
+      document.getElementById("modalBody").innerHTML = item.body;
+      document.getElementById("legalModal").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("legalModal").classList.remove("open");
+    }
+
+    document.getElementById("legalModal").addEventListener("click", (e) => {
+      if (e.target.id === "legalModal") closeModal();
+    });
+  </script>
+</body>
+</html>
